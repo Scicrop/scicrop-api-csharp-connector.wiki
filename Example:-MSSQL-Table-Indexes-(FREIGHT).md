@@ -1,0 +1,20 @@
+This SQL example is used when you need to collect FREIGHT data from AgroAPI.io and wants to store the collected date to your MSSQL database:
+
+```sql
+
+CREATE TABLE SCICROP_FREIGHT_T(
+  ID BIGINT IDENTITY(1,1) PRIMARY KEY,
+  CitySrc VARCHAR(255) NOT NULL,
+  ProvAcroSrc VARCHAR(255) NOT NULL,
+  CityDst VARCHAR(255) NOT NULL,
+  ProvAcroDst VARCHAR(255) NOT NULL,
+  CollectDate DATE NOT NULL,
+  CropRefID BIGINT NOT NULL,
+  CropName VARCHAR(255) NOT NULL,
+  CropSrc VARCHAR(255) NOT NULL, 
+  FreightPrice DECIMAL(10,5) NOT NULL,
+  TimeInsert DATETIME DEFAULT CURRENT_TIMESTAMP NOT NULL
+);
+CREATE INDEX freight_collect_idx ON SCICROP_FREIGHT_T (CollectDate);  
+CREATE UNIQUE INDEX freight_unique_idx ON SCICROP_FREIGHT_T (CitySrc, ProvAcroSrc, CityDst, ProvAcroDst, CollectDate, CropRefID, FreightPrice);
+```
