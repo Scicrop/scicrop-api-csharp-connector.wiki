@@ -20,3 +20,10 @@ CREATE TABLE SCICROP_FREIGHT_T(
 CREATE INDEX freight_collect_idx ON SCICROP_FREIGHT_T (CollectDate);  
 CREATE UNIQUE INDEX freight_unique_idx ON SCICROP_FREIGHT_T (CitySrcIbge, CityDestIbge, CollectDate, FreightPrice);
 ```
+If you need to drop these elements:
+
+```sql
+DROP TABLE SCICROP_FREIGHT_T;
+DROP INDEX freight_collect_idx;
+DROP INDEX freight_unique_idx;
+```
