@@ -24,6 +24,6 @@ If you need to drop these elements:
 
 ```sql
 DROP TABLE SCICROP_FREIGHT_T;
-DROP INDEX freight_collect_idx;
-DROP INDEX freight_unique_idx;
+DROP INDEX SCICROP_FREIGHT_T.freight_collect_idx;
+DROP INDEX SCICROP_FREIGHT_T.freight_unique_idx;
 ```
