@@ -18,5 +18,5 @@ CREATE TABLE SCICROP_FREIGHT_T(
   TimeInsert DATETIME DEFAULT CURRENT_TIMESTAMP NOT NULL
 );
 CREATE INDEX freight_collect_idx ON SCICROP_FREIGHT_T (CollectDate);  
-CREATE UNIQUE INDEX freight_unique_idx ON SCICROP_FREIGHT_T (CitySrc, ProvAcroSrc, CityDst, ProvAcroDst, CollectDate, CropRefID, FreightPrice);
+CREATE UNIQUE INDEX freight_unique_idx ON SCICROP_FREIGHT_T (CitySrcIbge, CityDestIbge, CollectDate, FreightPrice);
 ```
