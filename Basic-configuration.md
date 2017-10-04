@@ -19,3 +19,9 @@ Configuration for MS-SQLServer connection.
 ```xml
       connectionString="Data Source=localhost;Initial Catalog=agroapi_example_db;Integrated Security=True"
 ```
+
+## Silent mode ##
+
+The application can be executed in silent mode. From the folder were it is installed just run from terminal with this command: `agroapi-csharp-connector.exe silent`
+
+Both in GUI mode or Silent mode, the application will log its activity inside the Event Log. So, just open Event Viewer to check the status of each execution.
