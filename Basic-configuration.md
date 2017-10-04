@@ -2,7 +2,8 @@ The application has two configuration files, described bellow. In order to edit 
 
 Both files are located at: `DRIVE_LETTER:\Program Files (x86)\SciCrop AgroAPI Connector\`
 
-* agroapi.io.json
+* **agroapi.io.json**
+
 Configuration for connection with AgroAPI services.
 
 ```json
@@ -11,7 +12,8 @@ Configuration for connection with AgroAPI services.
       "hash":   " "
 ```
 
-* agroapi-csharp-connector.exe.config
+* **agroapi-csharp-connector.exe.config**
+
 Configuration for MS-SQLServer connection.
 
 ```xml
