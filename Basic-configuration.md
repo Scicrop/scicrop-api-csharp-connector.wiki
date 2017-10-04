@@ -11,3 +11,7 @@ Configuration for connection with AgroAPI services.
 
 ## agroapi-csharp-connector.exe.config ##
 Configuration for MS-SQLServer connection.
+
+```xml
+      connectionString="Data Source=localhost;Initial Catalog=agroapi_example_db;Integrated Security=True"
+```
