@@ -1,4 +1,4 @@
-This SQL example is used when you need to collect FREIGHT data from AgroAPI.io and wants to store the collected data to your MSSQL database:
+This SQL example is used when you need to collect FREIGHT data from AgroAPI.io and wants to store the collected data to your MS SQLServer database:
 
 ```sql
 
